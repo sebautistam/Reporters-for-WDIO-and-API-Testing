@@ -1,0 +1,11 @@
+{
+  "timeout": 15000,
+  "spec": "src/tests/**/*.test.js",
+  "reporter": "mochawesome",
+  "reporterOptions": {
+    "reportDir": "reports",
+    "reportFilename": "api-test-report",
+    "html": true,
+    "json": false
+  }
+}
